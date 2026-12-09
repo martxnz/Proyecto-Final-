@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.out
+templo
+build/
+.vscode/
+record.dat
