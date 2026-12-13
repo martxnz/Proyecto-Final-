@@ -1,0 +1,6 @@
+Reúne 3 reliquias y escapa por la Salida.
+Haz clic en una sala conectada a la tuya para moverte.
+Las trampas te quitan vida y un guardián te persigue.
+La llave de la Biblioteca abre la Cripta.
+La palanca de la Sala de Mecanismos abre el Santuario.
+H: pista   |   R: reiniciar
